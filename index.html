@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Кофейня «Тихий свет» — обжариваем сами, варим честно. Меню, атмосфера, доставка и самовывоз.">
+  <title>Тихий свет — кофейня</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <a href="#" class="logo">Тихий свет</a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#about">О нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#atmosphere">Атмосфера</a>
+      <a href="#delivery">Доставка</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1920&q=80" alt="" class="hero-img">
+      </div>
+
+      <!-- Пар из чашки -->
+      <svg class="steam" viewBox="0 0 100 200" aria-hidden="true">
+        <defs>
+          <mask id="steamMask">
+            <rect width="100" height="200" fill="white"/>
+            <ellipse cx="50" cy="100" rx="40" ry="80" fill="black" opacity="0.6"/>
+          </mask>
+        </defs>
+        <path class="steam-path" d="M50,180 C30,140 70,120 50,80 C30,40 70,20 50,-10" stroke="#ffffff" stroke-width="1.5" fill="none" opacity="0.25" mask="url(#steamMask)"/>
+        <path class="steam-path steam-path-2" d="M55,180 C75,140 35,120 55,80 C75,40 35,20 55,-10" stroke="#ffffff" stroke-width="1" fill="none" opacity="0.18" mask="url(#steamMask)"/>
+      </svg>
+
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="line"><span class="line-inner">Обжариваем сами.</span></span>
+          <span class="line"><span class="line-inner">Варим честно.</span></span>
+        </h1>
+        <p class="hero-sub">Кофейня у окна, где можно работать, встречаться или просто сидеть с чашкой.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">Меню</a>
+          <a href="#contacts" class="btn btn-outline">Как добраться</a>
+        </div>
+        <div class="hero-info">
+          <span>Москва, ул. Тихая, 12</span>
+          <span>Пн–Вс 8:00–21:00</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ О НАС ============ -->
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-text">
+          <h2 class="section-title reveal">Коротко о нас</h2>
+          <div class="brass-line reveal-line"></div>
+          <p class="reveal">Мы обжариваем зерно небольшими партиями каждую неделю. Берём у фермеров, с которыми знакомы лично, и не прячем дату обжарки.</p>
+          <p class="reveal">В меню — только то, что пьём сами. Без сиропов, которые перебивают вкус, и без слов «уютный» и «атмосферный».</p>
+        </div>
+        <figure class="about-photo reveal-mask">
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=80" alt="Бариста за работой" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ МЕНЮ ============ -->
+    <section class="menu section" id="menu">
+      <div class="container">
+        <h2 class="section-title reveal">Меню</h2>
+        <div class="brass-line reveal-line"></div>
+
+        <!-- Фильтры -->
+        <div class="filters reveal" role="group" aria-label="Фильтры меню">
+          <button class="filter-btn active" data-filter="all">Всё</button>
+          <button class="filter-btn" data-filter="coffee">Кофе</button>
+          <button class="filter-btn" data-filter="food">Еда</button>
+          <button class="filter-btn" data-filter="decaf">Без кофеина</button>
+          <button class="filter-btn" data-filter="takeaway">С собой</button>
+        </div>
+
+        <!-- Карточки -->
+        <div class="menu-grid" id="menuGrid">
+          <!-- Карточка 1 -->
+          <article class="menu-card reveal" data-category="coffee takeaway">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=400&q=80" alt="Эспрессо" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Эспрессо</h3>
+              <p class="composition">Эфиопия, промытая обработка. Ноты персика и чёрного чая.</p>
+              <div class="card-footer">
+                <span class="price">180 ₽</span>
+                <span class="tag">с собой</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 2 -->
+          <article class="menu-card reveal" data-category="coffee">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=400&q=80" alt="Капучино" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Капучино</h3>
+              <p class="composition">Плотное молоко, мягкая пенка. Классика без сюрпризов.</p>
+              <div class="card-footer">
+                <span class="price">240 ₽</span>
+                <span class="tag">растительное молоко</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 3 -->
+          <article class="menu-card reveal" data-category="coffee decaf">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=400&q=80" alt="Фильтр-кофе" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Фильтр-кофе</h3>
+              <p class="composition">Колумбия, декаф. Чистый вкус, без горечи.</p>
+              <div class="card-footer">
+                <span class="price">220 ₽</span>
+                <span class="tag">без кофеина</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 4 -->
+          <article class="menu-card reveal" data-category="food">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=400&q=80" alt="Круассан" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Круассан с миндалём</h3>
+              <p class="composition">Слоёное тесто, миндальный крем, немного соли.</p>
+              <div class="card-footer">
+                <span class="price">190 ₽</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 5 -->
+          <article class="menu-card reveal" data-category="coffee takeaway">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=400&q=80" alt="Флэт уайт" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Флэт уайт</h3>
+              <p class="composition">Двойной эспрессо и тонкий слой молока.</p>
+              <div class="card-footer">
+                <span class="price">260 ₽</span>
+                <span class="tag">с собой</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 6 -->
+          <article class="menu-card reveal" data-category="food">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=400&q=80" alt="Сэндвич" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Сэндвич с индейкой</h3>
+              <p class="composition">Хлеб на закваске, индейка, печёный перец.</p>
+              <div class="card-footer">
+                <span class="price">320 ₽</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 7 без фото -->
+          <article class="menu-card no-img reveal" data-category="coffee decaf">
+            <div class="card-body">
+              <h3>Какао</h3>
+              <p class="composition">Бельгийский шоколад, молоко, щепотка соли.</p>
+              <div class="card-footer">
+                <span class="price">210 ₽</span>
+                <span class="tag">без кофеина</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Выбор бариста -->
+        <div class="barista-choice reveal">
+          <div class="barista-marker" aria-hidden="true"></div>
+          <div>
+            <h3>Выбор бариста</h3>
+            <p>Эфиопия, промытая обработка. Ноты персика и чёрного чая. Обжарка 12 марта.</p>
+          </div>
+        </div>
+
+        <!-- Что взять впервые -->
+        <h2 class="section-title reveal" style="margin-top: 80px;">Что взять, если вы здесь впервые</h2>
+        <div class="brass-line reveal-line"></div>
+        <div class="first-time-grid">
+          <div class="first-time-card reveal">
+            <span class="first-time-num">01</span>
+            <h3>Капучино</h3>
+            <p>Если любите молоко и не хотите экспериментов. Мягко, предсказуемо, хорошо.</p>
+          </div>
+          <div class="first-time-card reveal">
+            <span class="first-time-num">02</span>
+            <h3>Фильтр-кофе</h3>
+            <p>Если хотите почувствовать зерно. Пьётся как чай, без горечи.</p>
+          </div>
+          <div class="first-time-card reveal">
+            <span class="first-time-num">03</span>
+            <h3>Круассан</h3>
+            <p>Если пришли на встречу и нужен повод остаться подольше.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ АТМОСФЕРА ============ -->
+    <section class="atmosphere section" id="atmosphere">
+      <div class="container">
+        <h2 class="section-title reveal">Атмосфера</h2>
+        <div class="brass-line reveal-line"></div>
+        <p class="reveal atmosphere-text">У нас можно работать, встречаться или просто сидеть у окна.</p>
+        <div class="atmosphere-grid">
+          <figure class="atm-item reveal-mask">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80" alt="Интерьер кофейни" loading="lazy">
+          </figure>
+          <figure class="atm-item reveal-mask">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80" alt="Столик у окна" loading="lazy">
+          </figure>
+          <figure class="atm-item reveal-mask">
+            <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=600&q=80" alt="Детали интерьера" loading="lazy">
+          </figure>
+          <figure class="atm-item reveal-mask">
+            <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=600&q=80" alt="Гости за столиком" loading="lazy">
+          </figure>
+          <figure class="atm-item reveal-mask">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="Чашка на столе" loading="lazy">
+          </figure>
+          <figure class="atm-item reveal-mask">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Свет из окна" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ДОСТАВКА ============ -->
+    <section class="delivery section" id="delivery">
+      <div class="container">
+        <h2 class="section-title reveal">Доставка и самовывоз</h2>
+        <div class="brass-line reveal-line"></div>
+
+        <div class="delivery-toggle reveal" role="tablist" aria-label="Способ получения">
+          <button class="delivery-btn active" data-delivery="delivery" role="tab" aria-selected="true">Доставка</button>
+          <button class="delivery-btn" data-delivery="pickup" role="tab" aria-selected="false">Самовывоз</button>
+        </div>
+
+        <div class="delivery-content reveal">
+          <div class="delivery-panel active" id="deliveryPanel" role="tabpanel">
+            <p>Доставляем по центру и ближайшим районам. Время — 30–50 минут. Заказ через Telegram или агрегаторы.</p>
+            <div class="delivery-links">
+              <a href="#" class="link-arrow">Написать в Telegram <span>→</span></a>
+              <a href="#" class="link-arrow">Открыть в Яндекс.Еде <span>→</span></a>
+            </div>
+          </div>
+          <div class="delivery-panel" id="pickupPanel" role="tabpanel">
+            <p>Заберите сами — так быстрее и дешевле. Скажите номер заказа на кассе. Готовим за 10–15 минут.</p>
+            <div class="delivery-links">
+              <a href="#contacts" class="link-arrow">Построить маршрут <span>→</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ КОНТАКТЫ ============ -->
+    <section class="contacts section" id="contacts">
+      <div class="container">
+        <h2 class="section-title reveal">Контакты</h2>
+        <div class="brass-line reveal-line"></div>
+
+        <div class="contacts-grid">
+          <div class="contacts-info reveal">
+            <p class="contacts-address">Москва, ул. Тихая, 12</p>
+            <p class="contacts-hours">Пн–Вс 8:00–21:00</p>
+            <a href="tel:+79991234567" class="contacts-phone">+7 (999) 123-45-67</a>
+
+            <div class="contacts-socials">
+              <a href="#" aria-label="Telegram">Telegram</a>
+              <a href="#" aria-label="VK">VK</a>
+              <a href="#" aria-label="Instagram">Instagram</a>
+            </div>
+
+            <div class="contacts-actions">
+              <a href="tel:+79991234567" class="btn btn-primary">Позвонить</a>
+              <a href="https://yandex.ru/maps/?text=Москва, ул. Тихая, 12" target="_blank" rel="noopener" class="btn btn-outline">Проложить маршрут</a>
+            </div>
+          </div>
+
+          <div class="contacts-map reveal-mask">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=37.6173%2C55.7558%2C37.6273%2C55.7618&layer=mapnik&marker=55.7588%2C37.6223"
+              style="border:0; width:100%; height:100%; min-height: 320px;"
+              allowfullscreen
+              title="Карта расположения кофейни">
+            </iframe>
+            <div class="map-marker" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Тихий свет</span>
+      <span>Обжариваем сами. Варим честно.</span>
+    </div>
+  </footer>
+
+  <!-- ============ МОБИЛЬНАЯ ПАНЕЛЬ ============ -->
+  <div class="mobile-bar" id="mobileBar">
+    <a href="#menu" class="mobile-bar-link">Меню</a>
+    <a href="tel:+79991234567" class="mobile-bar-link">Позвонить</a>
+    <a href="https://yandex.ru/maps/?text=Москва, ул. Тихая, 12" target="_blank" rel="noopener" class="mobile-bar-link">Маршрут</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
